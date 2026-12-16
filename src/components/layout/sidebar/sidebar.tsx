@@ -1,6 +1,6 @@
 "use client";
 import Logo from "@/public/techmaneger-logo.svg";
-import { ArrowLeft, House, SquareArrowRightExit } from "lucide-react";
+import { ArrowLeft, SquareArrowRightExit } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -58,6 +58,28 @@ export function Sidebar() {
         </div>
 
         {/* Footer */}
+        <div className="border-t mt-16 pt-4">
+          <div className="flex items-center gap-x-4 p-2">
+            {/* Avatar */}
+            <div className="bg-primary w-9 h-9 shrink-0 flex items-center justify-center rounded-full">
+              <span className="text-sm">JS</span>
+            </div>
+
+            {/* Informações e Logout */}
+            <div
+              className={`flex items-center justify-between overflow-hidden whitespace-nowrap transition-all duration-300 ${
+                open ? "flex-1 opacity-100" : "w-0 opacity-0"
+              }`}
+            >
+              <div className="flex flex-col min-w-0">
+                <h3 className="text-sm font-light">João da Silva</h3>
+                <span className="text-[10px]">Administrador</span>
+              </div>
+
+              <SquareArrowRightExit className="cursor-pointer shrink-0 ml-2 hover:text-rose-500" />
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
