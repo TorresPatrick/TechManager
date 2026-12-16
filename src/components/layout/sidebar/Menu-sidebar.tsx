@@ -9,12 +9,12 @@ import {
 } from "lucide-react";
 
 export const MenuSidebar = [
-  { title: "Dashboard", icon: <House /> },
-  { title: "Clientes", icon: <Users /> },
-  { title: "Equipamentos", icon: <Monitor /> },
-  { title: "OS", icon: <Wrench /> },
-  { title: "Serviços", icon: <List /> },
-  { title: "Estoque", icon: <Box /> },
-  { title: "Financeiro", icon: <DollarSign /> },
-  { title: "Relatórioso", icon: <House /> },
+  { title: "Dashboard", icon: <House />, route: "/dashboard" },
+  { title: "Clientes", icon: <Users />, route: "/clientes" },
+  { title: "Equipamentos", icon: <Monitor />, route: "/equipamentos" },
+  { title: "OS", icon: <Wrench />, route: "/ordem-de-serviço" },
+  { title: "Serviços", icon: <List />, route: "/servicos" },
+  { title: "Estoque", icon: <Box />, route: "/estoque" },
+  { title: "Financeiro", icon: <DollarSign />, route: "/financeiro" },
+  { title: "Relatórioso", icon: <House />, route: "/relatorios" },
 ];

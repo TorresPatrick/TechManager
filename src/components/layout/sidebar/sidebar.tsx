@@ -32,7 +32,7 @@ export function Sidebar() {
           </div>
 
           <h1
-            className={`text-white origin-left font-medium text-2xl duration-300 ${!open && "scale-0"}`}
+            className={`text-foreground origin-left font-medium text-2xl duration-300 ${!open && "scale-0"}`}
           >
             Tech<span className="text-primary">Maneger</span>
           </h1>
@@ -46,12 +46,14 @@ export function Sidebar() {
                 key={index}
                 className="flex items-center gap-x-4 cursor-pointer p-2 hover:bg-primary hover:rounded-xl"
               >
-                <span className="mr-2 ">{menu.icon}</span>
-                <h3
-                  className={` origin-left text-sm duration-300 ${!open && "scale-0"}`}
-                >
-                  {menu.title}
-                </h3>
+                <Link href={menu.route} className="flex">
+                  <span className="mr-2 ">{menu.icon}</span>
+                  <h3
+                    className={` origin-left text-sm duration-300 ${!open && "scale-0"}`}
+                  >
+                    {menu.title}
+                  </h3>
+                </Link>
               </li>
             ))}
           </ul>
