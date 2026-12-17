@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/src/components/theme-provider/theme-provider";
 import { Sidebar } from "@/src/components/layout/sidebar/sidebar";
+import Header from "@/src/components/header/header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,10 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col light">
         <ThemeProvider>
           <div className="flex">
             <Sidebar />
+            <Header />
             {children}
           </div>
         </ThemeProvider>
