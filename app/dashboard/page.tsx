@@ -1,8 +1,16 @@
-import { ArrowUp, House, Users } from "lucide-react";
+import { Card } from "@/src/components/cardPrimary/card";
+import {
+  ArrowUp,
+  ClipboardList,
+  DollarSign,
+  House,
+  Monitor,
+  Users,
+} from "lucide-react";
 
 export default function Dashboard() {
   return (
-    <div className="px-7 ">
+    <div className="w-full max-w-6xl mx-auto px-">
       <div className="flex items-center gap-2 my-6">
         <House className="size-14" />
         <div>
@@ -13,61 +21,29 @@ export default function Dashboard() {
         </div>
       </div>
 
-      <div className="flex justify-between">
-        <div className="bg-card rounded-2xl flex items-center gap-4 px-4 py-3 border">
-          <Users className="text-secondary size-12 bg-primary rounded-full p-2" />
-          <div>
-            <p className="font-bold">Total de Clientes</p>
-            <h1 className="font-extrabold text-3xl my-1">245</h1>
-            <p className="flex text-[12px]">
-              <ArrowUp className="text-emerald-500 size-4" />
-              <p className="text-emerald-500">12%</p>
-              em relação ao mês anterior
-            </p>
-          </div>
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 sm:px-5 xl:grid-cols-4 gap-4">
+        <Card
+          icon={Users}
+          number={245}
+          percentage="12"
+          title="Total de Clientes"
+        />
 
-        <div className="bg-card">
-          <Users />
-          <div>
-            <p>Total de Clientes</p>
-            <h1>245</h1>
-            <p>
-              <span className="text-emerald-500">
-                <ArrowUp />
-                12%
-              </span>
-            </p>
-          </div>
-        </div>
+        <Card icon={Monitor} number={320} percentage="8" title="Equipamentos" />
 
-        <div className="bg-card">
-          <Users />
-          <div>
-            <p>Total de Clientes</p>
-            <h1>245</h1>
-            <p>
-              <span className="text-emerald-500">
-                <ArrowUp />
-                12%
-              </span>
-            </p>
-          </div>
-        </div>
+        <Card
+          icon={ClipboardList}
+          number={189}
+          percentage="15"
+          title="Ordens de Serviço"
+        />
 
-        <div className="bg-card">
-          <Users />
-          <div>
-            <p>Total de Clientes</p>
-            <h1>245</h1>
-            <p>
-              <span className="text-emerald-500">
-                <ArrowUp />
-                12%
-              </span>
-            </p>
-          </div>
-        </div>
+        <Card
+          icon={DollarSign}
+          number="32.750,00"
+          percentage="20"
+          title="Receita do mês"
+        />
       </div>
     </div>
   );
