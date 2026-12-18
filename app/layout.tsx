@@ -29,10 +29,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
-          <div className="flex">
+          <div className="flex min-h-screen">
             <Sidebar />
-            <Header />
-            {children}
+
+            <div className="flex flex-1 min-w-0 flex-col">
+              <Header />
+
+              <main className="flex-1 min-w-0">{children}</main>
+            </div>
           </div>
         </ThemeProvider>
       </body>
